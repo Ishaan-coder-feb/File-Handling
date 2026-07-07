@@ -1,0 +1,23 @@
+file=open("bucket_list.txt","w")
+file.write("1.Visit a new country")
+file.write("\n 2.Go to a Amusment Park")
+file.write("\n 3. Eat at a famous resturaunt")
+file.close()
+file=open("bucket_list.txt","r")
+content=file.read()
+print(content)
+file.close()
+file=open("bucket_list.txt","r")
+lines=file.readlines()
+print("The number of lines in my bucket list is ",len(lines))
+file.close()
+file=open("bucket_list.txt","a")
+file.write("\n 4.Visit the Pyramids of Giza")
+file.write("\n 5. Become pro at cricket")
+file.close()
+file=open("bucket_list.txt","r")
+content=file.read()
+print("The final bucket list is  \n",content)
+
+
+

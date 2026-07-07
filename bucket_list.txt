@@ -1,0 +1,5 @@
+1.Visit a new country
+ 2.Go to a Amusment Park
+ 3. Eat at a famous resturaunt
+ 4.Visit the Pyramids of Giza
+ 5. Become pro at cricket
